@@ -1,0 +1,12 @@
+.gradient-mesh {
+    background-color: hsla(25, 100%, 50%, 0);
+    background-image: radial-gradient(at 84% 15%, hsla(25, 100%, 50%, 0.1) 0px, transparent 50%),
+    radial-gradient(at 10% 20%, hsla(260, 100%, 65%, 0.05) 0px, transparent 50%),
+    radial-gradient(at 80% 90%, hsla(25, 100%, 50%, 0.05) 0px, transparent 50%);
+}
+details > summary {
+    list-style: none;
+}
+details > summary::-webkit-details-marker {
+    display: none;
+}
