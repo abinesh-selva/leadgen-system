@@ -88,3 +88,12 @@ consultForm.addEventListener('submit', async (e) => {
 4.  **Access:**
     *   Website: `http://localhost:8000`
     *   Admin: `http://localhost:8000/admin`
+  
+Site URL:
+
+Home page: https://leadgen-landingpage.gt.tc/public/
+Admin page: https://leadgen-landingpage.gt.tc/public/admin/
+
+Admin login:
+Username: admin
+Password: Orange@2024
